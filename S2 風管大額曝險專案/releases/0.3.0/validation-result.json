@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "sinopac-large-exposure-release-validation.v1",
+  "candidateRoot": "/Users/ckwang/Projects/work/temp/S2 風管大額曝險專案/releases/0.3.0/sinopac-large-exposure-plugin",
+  "sourceSnapshotRoot": "/Users/ckwang/Projects/work/temp/S2 風管大額曝險專案/sources",
+  "version": "0.3.0",
+  "activeSources": 5,
+  "retiredSources": 0,
+  "referenceFiles": 6,
+  "status": "pass",
+  "errors": [],
+  "warnings": [],
+  "candidateValidator": {
+    "status": 0,
+    "stdout": "Plugin：sinopac-large-exposure-plugin\n有效來源：5\n已停用來源：0\nMarkdown 參考文件：6\n來源檔案驗證：disabled\n驗證通過：0 個錯誤。\n",
+    "stderr": ""
+  },
+  "zipPath": "/Users/ckwang/Projects/work/temp/S2 風管大額曝險專案/releases/0.3.0/sinopac-large-exposure-plugin-0.3.0.zip",
+  "zipSha256": "98f46dde83667273aa65572eba2129a1620ec008f83072ef94f3bbb5a6e7aa2d",
+  "zipBytes": 79478
+}
