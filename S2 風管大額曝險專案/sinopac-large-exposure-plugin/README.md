@@ -21,7 +21,7 @@ sinopac-large-exposure-plugin/
             └── validate-plugin.mjs
 ```
 
-每份原始文件對應一份 Markdown。0.2.0 的問答方式依 11/23「通報導航Chat!」Prompt 更新，收錄於 `skills/large-exposure-reporting/SKILL.md`。
+每份原始文件對應一份 Markdown。問答流程與引用規則收錄於 `skills/large-exposure-reporting/SKILL.md`。內部問答保留供判斷及作答，對外只列直接支持答案的正式文件與位置。
 
 ## 驗證
 
