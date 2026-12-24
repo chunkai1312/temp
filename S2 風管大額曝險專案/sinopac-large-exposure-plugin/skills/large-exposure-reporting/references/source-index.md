@@ -1,6 +1,6 @@
 ---
 title: 原始來源索引
-converted_on: 2026-12-23
+converted_on: 2026-12-24
 source_scope: sources/
 ---
 
@@ -16,7 +16,7 @@ source_scope: sources/
 | `SRC-002` | `sources/(行內規範)永豐金融控股公司「金控法第四十六條申報與揭露」相關作業細則.docx` | `internal-procedure.md` | `2065ddd8295a3186de355f7a5566a71731aaf0bd6b8cf80b8cb4b6a90b9dc06f` |
 | `SRC-003` | `sources/大額暴險呈報及系統相關QA.docx` | `qa.md` | `5c32a4d2bf79382d69039c170fb17e23015ff2a19b16ddc3032a60c7d75c0dc2` |
 | `SRC-004` | `sources/大額暴險系統操作流程畫面.pdf` | `system-operations.md` | `97fae2d318ec2b4e24c6b590a78094ce5efa4edd1dc54b2726282ac0940ae72f` |
-| `SRC-005` | `sources/永豐金控依金控法第四十六條申報與揭露相關作業說明.pdf` | `reporting-guide.md` | `c7e36dd679819fc88d40508fb547f348f41fa87e1e12c5739ec2236503919776` |
+| `SRC-005` | `sources/永豐金控依金控法第四十六條申報與揭露相關作業說明.pdf` | `reporting-guide.md` | `1db9e7368a8556605a094f64d2131f1befa69b367276fe5f6b2ea4041c12cbf3` |
 
 ## 已停用來源
 

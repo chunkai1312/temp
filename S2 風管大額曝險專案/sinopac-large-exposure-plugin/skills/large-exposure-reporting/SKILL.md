@@ -2,7 +2,7 @@
 name: large-exposure-reporting
 description: 回答永豐金控各子公司向金控風險管理處呈報大額暴險的問題，涵蓋金控法第四十六條、A07／表七、F19／表十九、集團歸戶與系統操作。適用於申報作業與規範查詢。
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # 大額暴險申報知識
